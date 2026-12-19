@@ -169,22 +169,6 @@
       "legenda": "",
       "descricao": "Uma peça curta que transforma dados e telas de produto em uma narrativa clara, com cara de marca premium.\n\nPeculiaridades do workflow:\n\n• Interface animada: telas do produto recriadas em motion, com cursor simulando a resposta do aluno e o feedback de certo e errado.\n\n• Tipografia cinética: contraste entre sans-serif pesada e serifada itálica para dar ritmo e hierarquia a cada mensagem.\n\n• Carrossel de cards: os padrões de erro deslizam lateralmente com desfoque de movimento, um por vez, guiando a leitura.\n\n• Narração sincronizada: locução e legendas na parte inferior da tela, no tempo exato de cada animação.\n\n• Identidade monocromática: preto e branco do começo ao fim, deixando o conteúdo como protagonista.\n\n• Fechamento com chamada para ação: o vídeo termina no próximo desafio e no botão \"Começar o treino\".\n\n• Entrega em 1920×1080 a 60 fps para animações bem suaves.",
       "video": "0f67741b78c1367293d5cb7700c17254"
-    },
-    {
-      "titulo": "Motion feito 100% com IA",
-      "cliente": "Autoria Própria",
-      "ano": "2026",
-      "tipo": "Motion",
-      "formato": "9:16",
-      "duracao": "00:00:19:22",
-      "papel": "Roteiro, direção e montagem",
-      "ferramentas": "Claude + HyperFrames, Gemini TTS, MusicGen",
-      "link": "",
-      "capa": "e05694cefa745fab6f1b9cb70f83f5c7",
-      "exemplo": false,
-      "legenda": "",
-      "descricao": "Vídeo vertical que explica, em 20 segundos, como criar vídeos com inteligência artificial, e que foi ele mesmo produzido inteiramente com IA: voz, música e animações.\n\nPeculiaridades do workflow:\n\n• Pipeline 100% IA: locução gerada no Gemini TTS, trilha no MusicGen e animações criadas com Claude + HyperFrames.\n\n• Tipografia cinética: títulos grandes e pesados que entram em sequência, com palavras de destaque em laranja.\n\n• Passo a passo visual: três etapas numeradas (escrever o prompt, gerar as cenas, ajustar e exportar) mostradas em telas de interface animadas.\n\n• Revelação no final: a virada \"E sabe o melhor?\" lista cada elemento feito por IA e fecha com o selo \"100% feito por IA\".\n\n• Legendas sincronizadas: cada frase da narração aparece na tela no tempo da fala, para quem assiste sem som.\n\n• Vertical nativo (9:16): pensado para Reels, TikTok e Shorts, entregue em 1080×1920.",
-      "video": "5b9d4dce557aae3ffef5ad902ea94c41"
     }
   ],
   "email": {

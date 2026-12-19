@@ -33,7 +33,6 @@ Atualizado em 09/11/2026.
 3. **Vídeo dinâmico para YouTube** — MedCof, "Choro, café & questão" (Singular Cast), 16:9, 9:19.
 4. **Quadro de PodCast** — MedCof, 16:9, 11:29.
 5. **Motion do QUIZ** — relatório do Quiz ENEM, motion design, 16:9, 30 s, 60 fps.
-6. **Motion feito 100% com IA** — 9:16, 20 s (Gemini TTS, MusicGen, Claude + HyperFrames).
 Tipos (filtros): Fashion Film, Reels, YouTube, Motion, Cortes.
 
 ## Ferramentas de edição no site (só para o dono, logado no claude.ai)
@@ -58,7 +57,7 @@ Tipos (filtros): Fashion Film, Reels, YouTube, Motion, Cortes.
 ## Vídeos: como foram tratados
 - No claude.ai cada arquivo tem limite de **20 MB**. Os vídeos vieram do Google Drive do Júlio e foram comprimidos
   com ffmpeg (H.264 + AAC, faststart). Podcasts longos em 960×540; verticais curtos em 720×1280 ou 1080×1920.
-- Vídeos já pequenos (Quiz ENEM, Motion IA) entraram sem compressão.
+- Vídeos já pequenos (Quiz ENEM) entraram sem compressão.
 - Os originais em alta continuam no Drive. Fora do claude.ai (Netlify/Vercel) não há limite de 20 MB.
 
 ## Pendências sugeridas
