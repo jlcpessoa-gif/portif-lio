@@ -515,6 +515,37 @@ agentation-toolbar { bottom: calc(var(--dock-h) + 16px + env(safe-area-inset-bot
 .rl-list .ok { color: var(--fg); }
 .rl-hint { grid-column: 1 / -1; margin: 0; }
 
+/* Celular: alvos de toque de 44 px (o visual não muda), textos um pouco maiores, foto centralizada e demo da Montagem sem estourar */
+@media (pointer: coarse) {
+  nav.right a { padding: 13px 5px; margin: -13px -5px; }
+  .theme { font-size: 20px; line-height: 1; padding: 12px 17px; margin: -12px -11px; }
+  .name { padding: 12px 0; margin: -12px 0; }
+  .filters button { padding: 11px 3px; margin: -11px -3px; }
+  .proj-bar a { padding: 14px 6px; margin: -14px -6px; }
+  .contact-side a, .mail { padding-block: 12px; margin-block: -12px; }
+  .link-u { padding-block: 11px; margin-block: -11px; }
+  .btn { min-height: 48px; }
+  .mo-btns button, .snd-btn { min-height: 44px; }
+  .rl-side { gap: 4px; }
+  .rl-side button { padding: 11px; }
+  .vbar button { padding: 12px 6px; margin: -10px -2px; }
+  .vb-scrub { height: 36px; }
+  /* os sublinhados acompanham o texto, não a área de toque maior */
+  nav.right a::after { left: 5px; right: 5px; bottom: 8px; }
+  .link-u::after { bottom: 8px; }
+  .mail::after { bottom: calc(12px - .1em); }
+  .frame .play.vplay { padding: 17px 22px; }
+}
+@media (max-width: 760px) {
+  .mono { font-size: 12px; }
+  .ex, .row .vid, .ba-tag { font-size: 11px; }
+  .portrait .burn { font-size: 11px; }
+  .sheet dt { font-size: 12px; }
+  .mo-top { font-size: 11px; }
+  main .hero .portrait-wrap { width: 230px; max-width: 100%; margin-inline: auto; }
+  .mt-clip i { width: clamp(14px, calc((100vw - 56px) / 12 - 2px), 27px); aspect-ratio: auto; }
+}
+
 /* Motion: curva de animação ao vivo */
 .mo { display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: 16px; align-items: stretch; }
 .mo-stage { background: #070707; color: #f1efe9; min-height: 220px; padding: 20px 22px 26px; display: grid; align-content: space-between; gap: 16px; position: relative; overflow: hidden; }
@@ -1430,7 +1461,12 @@ const Player = (() => {
   bPlay.addEventListener("click", () => { toggle(); wake(); });
   bMute.addEventListener("click", () => { v.muted = !v.muted; ui(); });
   bFull.addEventListener("click", () => {
-    try { if (document.fullscreenElement) document.exitFullscreen(); else { const pr = fr.requestFullscreen && fr.requestFullscreen(); if (pr && pr.catch) pr.catch(() => {}); } } catch (e) {}
+    try {
+      if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      else if (fr.requestFullscreen) { const pr = fr.requestFullscreen(); if (pr && pr.catch) pr.catch(() => {}); }
+      else if (fr.webkitRequestFullscreen) fr.webkitRequestFullscreen();
+      else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();   // iPhone: só o próprio vídeo vai para a tela cheia (player nativo)
+    } catch (e) {}
   });
   let drag = false;
   scrub.addEventListener("pointerdown", e => { drag = true; scrub.setPointerCapture(e.pointerId); seek(e); });
